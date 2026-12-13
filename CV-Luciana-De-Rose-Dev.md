@@ -8,7 +8,7 @@ Desenvolvedora Front-end & UI Engineering
 **LinkedIn**  [https://www.linkedin.com/in/luciana-de-rose-39a20471/](https://www.linkedin.com/in/luciana-de-rose-39a20471/)  (em edição)  
 **GitHub**  [https://github.com/lucianaderose](https://github.com/lucianaderose)  
 **Portfólio de design gráfico**  [https://www.behance.net/rosesdesign](https://www.behance.net/rosesdesign)  
-**CV Completo e CV Dev**  https://github.com/lucianaderose/curriculo  
+**CV Completo e CV Dev**  https://github.com/lucianaderose/cv  
 
 ### Objetivo e perfil
 * **Objetivo**  Atuar em desenvolvimento front-end aliando design gráfico, criação de projetos, concepção de soluções e noções de marketing (sem experiência profissional prévia em programação ou marketing).
