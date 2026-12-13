@@ -11,10 +11,10 @@ Desenvolvimento, Design Gráfico, Marketing
 **CV Completo e CV Dev**   https://github.com/lucianaderose/curriculo  
 
 ### Perfil e percurso recente
-* **Interesse em front-end**  Vontade de trabalhar em front-end aliando design gráfico, criação de projetos, pensar nos projetos e um pouco de marketing (sem experiência profissional em programação ou marketing; trajetória profissional anterior em design gráfico).
+* **Interesse em design gráfico, marketing, front-end**  criação de projetos (sem experiência profissional em programação ou marketing; trajetória profissional anterior em design gráfico).
 * **Percurso de 2020 a 2026**
   * **2020–2023**  Trabalhos freelance em design gráfico para Let's Café, Cestas da Rô e M&G Construções (além de registro anterior com Mais Doce).
-  * **Pós-graduação ESPM**  Curso na ESPM em Marketing e Design Digital (conclusão/encerramento por volta de 2023).
+  * **Pós-graduação ESPM**  Curso na ESPM em Marketing e Design Digital – conclusão em 2022.
   * **2023–2024**  Pós-graduação em programação / Desenvolvimento Full Stack.
   * **2025**  Dedicação a aulas particulares de programação.
   * **2026**  Início de curso em psicanálise.
