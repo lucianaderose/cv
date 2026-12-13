@@ -2,19 +2,13 @@
 Desenvolvedora Front-end & UI Engineering
 
 ### Informações pessoais
-**Local**  Rio de Janeiro, RJ – Brasil  
-
-**Telefone**  +55 21 99736.1880  
-
-**E-mail**  lucianaderosestudio@gmail.com  
-
-**LinkedIn** [https://www.linkedin.com/in/luciana-de-rose-39a20471/](https://www.linkedin.com/in/luciana-de-rose-39a20471/)  
-
-**GitHub** [https://github.com/lucianaderose](https://github.com/lucianaderose)  
-
-**Portfólio de design gráfico** [https://www.behance.net/rosesdesign](https://www.behance.net/rosesdesign)  
-
-**CV Completo e CV Dev**  https://github.com/lucianaderose/curriculo  
+**Local**  Rio de Janeiro, RJ – Brasil  <br>
+**Telefone**  +55 21 99736.1880  <br>
+**E-mail**  lucianaderosestudio@gmail.com  <br>
+**LinkedIn** [https://www.linkedin.com/in/luciana-de-rose-39a20471/](https://www.linkedin.com/in/luciana-de-rose-39a20471/)  <br>
+**GitHub** [https://github.com/lucianaderose](https://github.com/lucianaderose)  <br>
+**Portfólio de design gráfico** [https://www.behance.net/rosesdesign](https://www.behance.net/rosesdesign)  <br>
+**CV Completo e CV Dev**  https://github.com/lucianaderose/curriculo  <br>
 
 ### Objetivo e perfil
 * **Objetivo:** Atuar em desenvolvimento front-end aliando design gráfico, criação de projetos, concepção de soluções e noções de marketing, sem experiência profissional prévia em programação ou marketing.
