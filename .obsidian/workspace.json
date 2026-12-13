@@ -35,7 +35,8 @@
               "title": "CV-Luciana-De-Rose-Completo"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,10 +212,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e36d1d0d337f3685",
+  "active": "c339858da0493639",
   "lastOpenFiles": [
-    "CV-Luciana-De-Rose-Completo.md",
     "CV-Luciana-De-Rose-Dev.md",
+    "CV-Luciana-De-Rose-Completo.md",
     "diplomas certificados historico escolar/diploma_acessibilize-se.jpg",
     "diplomas certificados historico escolar/diplomas_PROCESSO-CRIATIVO-famoso-prof-charles-watson.jpg",
     "diplomas certificados historico escolar/diploma_SVA-faculdade-em-nova-iorque.jpg",
