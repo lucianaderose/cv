@@ -2,13 +2,13 @@
 Desenvolvimento, Design Gráfico, Marketing
 
 ### Informações pessoais
-**Local**  Rio de Janeiro, RJ – Brasil
-**Telefone**  +55 21 99736.1880
-**E-mail**  lucianaderosestudio@gmail.com
-**LinkedIn** [https://www.linkedin.com/in/luciana-de-rose-39a20471/](https://www.linkedin.com/in/luciana-de-rose-39a20471/)
-**GitHub** [https://github.com/lucianaderose](https://github.com/lucianaderose)
-**Portfólio de design gráfico** [https://www.behance.net/rosesdesign](https://www.behance.net/rosesdesign)
-**CV Completo e CV Dev**  https://github.com/lucianaderose/curriculo
+**Local**  Rio de Janeiro, RJ – Brasil  
+**Telefone**  +55 21 99736.1880  
+**E-mail**  lucianaderosestudio@gmail.com  
+**LinkedIn** [https://www.linkedin.com/in/luciana-de-rose-39a20471/](https://www.linkedin.com/in/luciana-de-rose-39a20471/)  
+**GitHub** [https://github.com/lucianaderose](https://github.com/lucianaderose)  
+**Portfólio de design gráfico** [https://www.behance.net/rosesdesign](https://www.behance.net/rosesdesign)  
+**CV Completo e CV Dev**  https://github.com/lucianaderose/curriculo  
 
 ### Perfil e percurso recente
 * **Interesse em front-end:** Vontade de trabalhar em front-end aliando design gráfico, criação de projetos, pensar nos projetos e um pouco de marketing (sem experiência profissional em programação ou marketing; trajetória profissional anterior em design gráfico).
@@ -34,7 +34,7 @@ Desenvolvimento, Design Gráfico, Marketing
 
 ### Idiomas
 * **2003:** Our Lady of Mercy School – escola bilíngue americana no Rio de Janeiro, estudando inglês desde os 3 anos de idade; alfabetização em inglês incluindo ensino médio; inglês avançado, fluente – concluído.
-* **2005:** Francês básico – concluído; chinês básico – concluído. Estudei um pouco, não tenho noções básicas
+* **2005:** Francês básico – concluído; chinês básico – concluído. Estudei um pouco, não tenho noções básicas de conversação.
 
 ### Cursos
 * **2026:** Iniciando curso em psicanálise - ABPC - Associação Brasileira de Psicanálise Clínica https://abpconline.org/formacao-psicanalise/.
@@ -78,4 +78,4 @@ Desenvolvimento, Design Gráfico, Marketing
 * **2006:** Estágio no Núcleo de Arte Eletrônica – PUC-Rio.
 * **2006:** Quadratim – estágio em escritório de design.
 
-*Por favor, acesse meus links para ver meu CV e portfólio atualizado. Obrigada!*
+*Por favor, acesse meus links para ver meu currículo e portfólio atualizado. Obrigada!*

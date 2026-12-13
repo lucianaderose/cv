@@ -34,9 +34,7 @@ Desenvolvedora Front-end & UI Engineering
 * **2012:** Opção Jeans, Valéria London Design e projetos gráficos – identidade visual, sinalização, fachadas, manuais de marca, catálogo de padronagens e materiais promocionais/editoriais.
 * **2006–2011:** Atuações e estágios anteriores em design gráfico, projetos editoriais, comunicação visual e Núcleo de Arte Eletrônica da PUC-Rio.
 
-*Por favor, acesse meus links para ver meu CV e portfólio atualizado.*
-*Tenho uma história bastante rica, fiz muitos cursos inclusive em faculdade americana em Nova Iorque.*
-Obrigada!*
+*Por favor, acesse meus links para ver meu currículo completo, cursos em Nova Iorque, portfólio, entre outros. Obrigada!*
 
 
 
